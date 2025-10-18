@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TradeSphere - الرسائل الخاصة</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo"><h1>TradeSphere 📈</h1></div>
+        <div class="search-bar"><input type="text" placeholder="ابحث عن متداولين..."></div>
+        <nav class="nav-links">
+            <a href="index.html" class="nav-icon">الرئيسية</a>
+            <a href="messages.html" class="nav-icon active">الرسائل</a> 
+            <a href="notifications.html" class="nav-icon">الإشعارات</a>
+            <a href="profile.html" class="profile-link">الملف الشخصي</a>
+        </nav>
+    </header>
+
+    <div id="main-layout" class="centered-layout"> 
+        
+        <main id="messages-container" class="section">
+            
+            <div class="messages-layout">
+                
+                <aside class="chat-sidebar">
+                    <div class="chat-list-item active-chat">
+                        <img src="user-1.jpg" alt="صورة المستخدم" class="avatar-sm">
+                        <div class="chat-info">
+                            <span class="chat-user">المتداول خالد</span>
+                            <p class="last-message">تمام، سأفتح صفقة بيع الآن.</p>
+                        </div>
+                    </div>
+                    <div class="chat-list-item new-message">
+                        <img src="user-2.jpg" alt="صورة المستخدم" class="avatar-sm">
+                        <div class="chat-info">
+                            <span class="chat-user">المحللة سارة</span>
+                            <p class="last-message">لديك رسالة جديدة: هل قرأت التحليل الجديد؟</p>
+                        </div>
+                    </div>
+                    <div class="chat-list-item">
+                        <img src="user-3.jpg" alt="صورة المستخدم" class="avatar-sm">
+                        <div class="chat-info">
+                            <span class="chat-user">فريق الدعم</span>
+                            <p class="last-message">نشكرك على تواصلك.</p>
+                        </div>
+                    </div>
+                    <div class="chat-list-item"><div class="chat-info"><span class="chat-user">متداول 4</span><p class="last-message">رسالة قديمة...</p></div></div>
+                    <div class="chat-list-item"><div class="chat-info"><span class="chat-user">متداول 5</span><p class="last-message">مرحباً...</p></div></div>
+                </aside>
+
+                <section class="chat-window">
+                    <div class="chat-header">
+                        <button class="back-to-list-btn">←</button> 
+                        <img src="user-1.jpg" alt="صورة المستخدم" class="avatar">
+                        <span>المتداول خالد</span>
+                    </div>
+                    
+                    <div class="chat-messages">
+                        <div class="message incoming">
+                            <p>مرحباً! ما رأيك في زوج USD/JPY اليوم؟</p>
+                            <span class="time">10:30 صباحاً</span>
+                        </div>
+                        <div class="message outgoing">
+                            <p>أعتقد أنه سيشهد صعودًا طفيفًا. هل لديك تحليل؟</p>
+                            <span class="time">10:35 صباحاً</span>
+                        </div>
+                        <div class="message incoming">
+                            <p>تمام، سأفتح صفقة بيع الآن.</p>
+                            <span class="time">10:40 صباحاً</span>
+                        </div>
+                    </div>
+                    
+                    <div class="chat-input-box">
+                        <input type="text" placeholder="اكتب رسالتك...">
+                        <button class="send-btn">إرسال</button>
+                    </div>
+                </section>
+            </div>
+
+        </main>
+        
+    </div> 
+
+    <footer><p>&copy; 2025 TradeSphere. الخصوصية | شروط الاستخدام.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>

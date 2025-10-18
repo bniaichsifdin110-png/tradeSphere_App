@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TradeSphere - الملف الشخصي</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo"><h1>TradeSphere 📈</h1></div>
+        <div class="search-bar"><input type="text" placeholder="ابحث عن متداولين..."></div>
+        <nav class="nav-links">
+            <a href="index.html" class="nav-icon">الرئيسية</a>
+            <a href="messages.html" class="nav-icon">الرسائل</a> 
+            <a href="notifications.html" class="nav-icon">الإشعارات</a>
+            <a href="profile.html" class="profile-link active">الملف الشخصي</a>
+        </nav>
+    </header>
+
+    <div id="main-layout" class="profile-layout">
+        
+        <aside id="profile-info-sidebar">
+            
+            <div class="section profile-card">
+                <img src="my-avatar.jpg" alt="صورتي الشخصية" class="profile-main-avatar">
+                <h2>المتداول المبتدئ</h2>
+                <span class="profile-title">متداول عملات وسلع</span>
+                
+                <div class="profile-stats">
+                    <div><span>1.2K</span><p>متابع</p></div>
+                    <div><span>500</span><p>متابَع</p></div>
+                    <div><span>150</span><p>منشور</p></div>
+                </div>
+                
+                <p class="profile-bio">مبتدئ مهتم بتداول العملات والسلع. أشارك صفقاتي وأتعلم من المجتمع. هدف 1000 نقطة هذا الشهر.</p>
+                <button class="action-btn edit-btn">تعديل الملف الشخصي</button>
+            </div>
+            
+            <div class="section">
+                <h3>ملخص الإحصائيات</h3>
+                <ul class="stats-list">
+                    <li>أكثر الأصول تداولاً: الذهب 🥇</li>
+                    <li>نسبة النجاح: 65% 🟢</li>
+                    <li>تاريخ الانضمام: 2024/01/15</li>
+                </ul>
+            </div>
+        </aside>
+
+        <main id="profile-feed">
+            <h2>منشوراتي وصفقاتي</h2>
+            
+            <div class="post">
+                <div class="post-header">
+                    <img src="my-avatar.jpg" alt="صورتي" class="avatar">
+                    <div class="post-info">
+                        <span class="post-author">المتداول المبتدئ</span>
+                        <span class="post-time">نشر قبل يومين</span>
+                    </div>
+                </div>
+                <p class="post-content">صفقة ناجحة على الجنيه الاسترليني/دولار كندي! حققت 75 نقطة. سأنشر التحليل قريباً.</p>
+                
+                <div class="post-actions-bar">
+                    <button class="action-btn">إعجاب (50) 👍</button>
+                    <button class="action-btn">تعليق (10) 💬</button>
+                    <button class="action-btn">مشاركة 🔁</button>
+                </div>
+            </div>
+            
+            <div class="post">...</div>
+        </main>
+        
+    </div> 
+
+    <footer><p>&copy; 2025 TradeSphere. الخصوصية | شروط الاستخدام.</p></footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

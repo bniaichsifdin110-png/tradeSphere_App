@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TradeSphere - منصة التداول الاجتماعي</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <h1>TradeSphere 📈</h1>
+        </div>
+        
+        <div class="search-bar">
+            <input type="text" placeholder="ابحث عن متداولين، صفقات، أو أصول...">
+        </div>
+        
+        <nav class="nav-links">
+            <a href="index.html" class="nav-icon active">الرئيسية</a>
+            <a href="messages.html" class="nav-icon">الرسائل</a> 
+            <a href="notifications.html" class="nav-icon">الإشعارات</a>
+            <a href="profile.html" class="profile-link">الملف الشخصي</a>
+        </nav>
+    </header>
+
+    <div id="main-layout">
+        
+        <aside id="left-sidebar">
+            
+            <div class="section">
+                <h3>أنا والمتداولون</h3>
+                <ul class="nav-list">
+                    <li><a href="profile.html">ملفي الشخصي</a></li>
+                    <li><a href="messages.html">رسائلي الخاصة</a></li>
+                    <li><a href="#">صفقاتي المحفوظة</a></li>
+                    <li><a href="#">المتداولون المتابعون</a></li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h3>طلبات الصداقة</h3>
+                <div class="friend-request" id="friend-request-1">
+                    <span class="friend-name">متداول أحمد</span>
+                    <button class="action-btn accept">قبول</button>
+                    <button class="action-btn decline">رفض</button>
+                </div>
+                <div class="friend-request" id="friend-request-2">
+                    <span class="friend-name">محللة سارة</span>
+                    <button class="action-btn accept">قبول</button>
+                    <button class="action-btn decline">رفض</button>
+                </div>
+            </div>
+        </aside>
+
+        <main id="main-feed">
+            
+            <div id="create-post-box" class="section"> 
+                <h3>انشر صفقة أو تحليلاً جديداً</h3>
+                <textarea id="post-text" placeholder="شارك تحليل، فكرة، أو صفقة تداول ناجحة..."></textarea>
+                
+                <div class="post-options">
+                    <button class="option-btn">📸 صورة/مخطط</button>
+                    <button class="option-btn">📹 فيديو تداول</button>
+                    <button class="option-btn">🔗 رابط لصفقة</button>
+                </div>
+                <button id="publish-btn">نشر الآن</button>
+            </div>
+            
+            <h2>موجز الصفقات الحالية</h2>
+            <div id="posts-container">
+                
+                <div class="post" id="sample-post-1">
+                    <div class="post-header">
+                        <img src="user-avatar-1.jpg" alt="صورة المستخدم" class="avatar">
+                        <div class="post-info">
+                            <span class="post-author">اسم متداول محترف</span>
+                            <span class="post-time">نشر قبل ساعة</span>
+                        </div>
+                    </div>
+                    <p class="post-content">أغلقنا صفقة EUR/USD بربح 50 نقطة اليوم! التحليل كان صحيحاً بخصوص منطقة الدعم.</p>
+                    <img src="chart-example-1.jpg" alt="صورة للصفقة" class="post-image">
+                    
+                    <div class="post-actions-bar">
+                        <button class="action-btn">إعجاب (150) 👍</button>
+                        <button class="action-btn">تعليق (25) 💬</button>
+                        <button class="action-btn">مشاركة 🔁</button>
+                        <button class="action-btn request-friend">طلب صداقة</button>
+</div>
+                </div>
+                
+                <div class="post" id="sample-post-2">
+                    <div class="post-header">
+                        <img src="user-avatar-2.jpg" alt="صورة المستخدم" class="avatar">
+                        <div class="post-info">
+                            <span class="post-author">محلل مبتدئ</span>
+                            <span class="post-time">نشر قبل 3 ساعات</span>
+                        </div>
+                    </div>
+                    <p class="post-content">هل من الممكن أن نرى تصحيحًا قويًا على النفط الخام هذا الأسبوع؟ شاركوني آراءكم.</p>
+                    
+                    <div class="post-actions-bar">
+                        <button class="action-btn">إعجاب (30) 👍</button>
+                        <button class="action-btn">تعليق (15) 💬</button>
+                        <button class="action-btn">مشاركة 🔁</button>
+                        <button class="action-btn request-friend">متابعة</button>
+                    </div>
+                </div>
+
+            </div>
+            
+        </main>
+
+        <aside id="right-sidebar">
+            
+            <div class="section additional-nav">
+                <h3>خدمات TradeSphere</h3>
+                <ul class="nav-list">
+                    <li><a href="groups.html">المجموعات 🤝</a></li> 
+                    <li><a href="settings.html">الإعدادات ⚙️</a></li>
+                    <li><a href="help.html">المساعدة والدعم ❓</a></li>
+                    <li><a href="stats.html">إحصائيات المنصة 📊</a></li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h3>أفضل المتداولين للمتابعة</h3>
+                <ul class="suggestion-list">
+                    <li>متداول خالد <button class="follow-btn">تابع</button></li>
+                    <li>خبيرة منى <button class="follow-btn">تابع</button></li>
+                    <li>جروب صفقات اليوم</li>
+                </ul>
+            </div>
+            
+            <div class="section ad-box">
+                <h3>إعلان</h3>
+                <p>تداول مع أفضل وسيط موثوق! انقر هنا لفتح حساب تجريبي.</p>
+            </div>
+        </aside>
+
+    </div> <footer>
+        <p>&copy; 2025 TradeSphere. الخصوصية | شروط الاستخدام.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
